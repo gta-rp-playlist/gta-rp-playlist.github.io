@@ -2,6 +2,10 @@
 <display-name>clearepg</display-name>
 </channel>
 
+<channel id="xqc.us">
+<display-name>xqc</display-name>
+</channel>
+
 <channel id="curvyelephant.us">
 <display-name>curvyelephant</display-name>
 </channel>
@@ -26,6 +30,14 @@
 <display-name>Jettt</display-name>
 </channel>
 
+<channel id="APPLESHAMPOO.us">
+<display-name>APPLESHAMPOO</display-name>
+</channel>
+
+<channel id="misaratae.us">
+<display-name>misaratae</display-name>
+</channel>
+
 <channel id="1Buggah.us">
 <display-name>1Buggah</display-name>
 </channel>
@@ -36,30 +48,6 @@
 
 <channel id="kyle.us">
 <display-name>kyle</display-name>
-</channel>
-
-<channel id="xqc.us">
-<display-name>xqc</display-name>
-</channel>
-
-<channel id="hol_stream.us">
-<display-name>hol_stream</display-name>
-</channel>
-
-<channel id="kaelea.us">
-<display-name>kaelea</display-name>
-</channel>
-
-<channel id="falloftheseason.us">
-<display-name>falloftheseason</display-name>
-</channel>
-
-<channel id="APPLESHAMPOO.us">
-<display-name>APPLESHAMPOO</display-name>
-</channel>
-
-<channel id="NinjaJessica.us">
-<display-name>NinjaJessica</display-name>
 </channel>
 
 <channel id="TSOR_Twang.us">
@@ -74,8 +62,28 @@
 <display-name>4hbunger</display-name>
 </channel>
 
+<channel id="hol_stream.us">
+<display-name>hol_stream</display-name>
+</channel>
+
+<channel id="kaelea.us">
+<display-name>kaelea</display-name>
+</channel>
+
+<channel id="falloftheseason.us">
+<display-name>falloftheseason</display-name>
+</channel>
+
+<channel id="NinjaJessica.us">
+<display-name>NinjaJessica</display-name>
+</channel>
+
 <channel id="royalcreates.us">
 <display-name>royalcreates</display-name>
+</channel>
+
+<channel id="gregsstory.us">
+<display-name>gregsstory</display-name>
 </channel>
 
 <channel id="rexs.us">
@@ -174,39 +182,58 @@
 <display-name>joans</display-name>
 </channel>
 
+<channel id="thedlinquent.us">
+<display-name>thedlinquent</display-name>
+</channel>
+
+<channel id="imaceinhd.us">
+<display-name>imaceinhd</display-name>
+</channel>
+
+<channel id="frododachi.us">
+<display-name>frododachi</display-name>
+</channel>
+
+<programme start="20261213180751 +0000" stop="20261216130751 +0000" channel="xqc.us">
+<title lang="en"> 🛜LIVE🛜ALERT🛜LOCKIN🛜BIG🛜DAY🛜DRAMA🛜NEWS🛜VIDEOS🛜HYPERCODING🛜REAL VIDEO GAMES🛜F0R EVERYONE🛜ASTRA MEGACOOKING TODAY🛜PULL UP🛜 </title>
+<desc lang="en"> Started: 1:07PM
+Playing: Just Chatting
+Viewers: 17150 </desc>
+</programme>
+
 <programme start="20261213124143 +0000" stop="20261216074143 +0000" channel="curvyelephant.us">
 <title lang="en"> Matt Rhodes - nopixel V - </title>
 <desc lang="en"> Started: 7:41AM
 Playing: Grand Theft Auto V
-Viewers: 828 </desc>
+Viewers: 800 </desc>
 </programme>
 
 <programme start="20261213175815 +0000" stop="20261216125815 +0000" channel="nikez.us">
 <title lang="en"> Building a city - Socials @nikez </title>
 <desc lang="en"> Started: 12:58PM
 Playing: Citystate Metropolis
-Viewers: 44 </desc>
+Viewers: 46 </desc>
 </programme>
 
 <programme start="20261213153135 +0000" stop="20261216103135 +0000" channel="NeveRossa.us">
 <title lang="en"> ✨CALM SUNDAY VIBES✨nopixel V✨kofi yt socials </title>
 <desc lang="en"> Started: 10:31 am
 Playing: Grand Theft Auto V
-Viewers: 187 </desc>
+Viewers: 206 </desc>
 </programme>
 
 <programme start="20261213092653 +0000" stop="20261216042653 +0000" channel="Cosmic.us">
 <title lang="en"> NoPixel V - not drunk (but can be) finlay - discord merch </title>
 <desc lang="en"> Started: 04:26 am
 Playing: Grand Theft Auto V
-Viewers: 117 </desc>
+Viewers: 116 </desc>
 </programme>
 
 <programme start="20261213161834 +0000" stop="20261216111834 +0000" channel="Aheeyuh.us">
 <title lang="en"> 🤓 Normie Reece ✨- NoPixel V - CIV - Partner Push </title>
 <desc lang="en"> Started: 11:18 am
 Playing: Grand Theft Auto V
-Viewers: 108 </desc>
+Viewers: 93 </desc>
 </programme>
 
 <programme start="20261213141334 +0000" stop="20261216091334 +0000" channel="Jettt.us">
@@ -216,11 +243,25 @@ Playing: Grand Theft Auto V
 Viewers: 24 </desc>
 </programme>
 
+<programme start="20261213180941 +0000" stop="20261216130941 +0000" channel="APPLESHAMPOO.us">
+<title lang="en"> ❄️ SUBATHON TOMORROW ⛄ nopixel v -- MORGAN ⛄ </title>
+<desc lang="en"> Started: 01:09 pm
+Playing: Grand Theft Auto V
+Viewers: 15 </desc>
+</programme>
+
+<programme start="20261213173447 +0000" stop="20261216123447 +0000" channel="misaratae.us">
+<title lang="en"> Taelyn Thuy Le - NoPixel V - Feeling decaffeinated.. send HELP D: gtarp npv np4 socials </title>
+<desc lang="en"> Started: 12:34 pm
+Playing: Grand Theft Auto V
+Viewers: 8 </desc>
+</programme>
+
 <programme start="20261213163512 +0000" stop="20261216113512 +0000" channel="1Buggah.us">
 <title lang="en"> Mock Thompson - Nopixel 4.0 </title>
 <desc lang="en"> Started: 11:35 am
 Playing: Grand Theft Auto V
-Viewers: 2 </desc>
+Viewers: 3 </desc>
 </programme>
 
 <programme start="20261213123913 +0000" stop="20261216073913 +0000" channel="Hellknight86.us">
@@ -234,49 +275,7 @@ Viewers: 2 </desc>
 <title lang="en"> OFFICER JACK BARKER - nopixel V </title>
 <desc lang="en"> Started: 9:01AM
 Playing: Grand Theft Auto V
-Viewers: 1468 </desc>
-</programme>
-
-<programme start="20261213180751 +0000" stop="20261216130751 +0000" channel="xqc.us">
-<title lang="en"> 🛜LIVE🛜ALERT🛜LOCKIN🛜BIG🛜DAY🛜DRAMA🛜NEWS🛜VIDEOS🛜HYPERCODING🛜REAL VIDEO GAMES🛜F0R EVERYONE🛜ASTRA MEGACOOKING TODAY🛜PULL UP🛜 </title>
-<desc lang="en"> Started: 1:07PM
-Playing: Just Chatting
-Viewers: 9232 </desc>
-</programme>
-
-<programme start="20261213174025 +0000" stop="20261216124025 +0000" channel="hol_stream.us">
-<title lang="en"> JUNE - NOPIXEL V AOE monitor broke everything broke scuffed stream </title>
-<desc lang="en"> Started: 12:40PM
-Playing: Grand Theft Auto V
-Viewers: 169 </desc>
-</programme>
-
-<programme start="20261213173712 +0000" stop="20261216123712 +0000" channel="kaelea.us">
-<title lang="en"> Eliza D. Stellano - Mayor of Los Sundays 🧑‍🎄 - nopixel V </title>
-<desc lang="en"> Started: 12:37PM
-Playing: Grand Theft Auto V
-Viewers: 66 </desc>
-</programme>
-
-<programme start="20261213125542 +0000" stop="20261216075542 +0000" channel="falloftheseason.us">
-<title lang="en"> Duck Dinner time break - - NPV - (: </title>
-<desc lang="en"> Started: 7:55AM
-Playing: Grand Theft Auto V
-Viewers: 119 </desc>
-</programme>
-
-<programme start="20261213180941 +0000" stop="20261216130941 +0000" channel="APPLESHAMPOO.us">
-<title lang="en"> ❄️ SUBATHON TOMORROW ⛄ nopixel v -- MORGAN ⛄ </title>
-<desc lang="en"> Started: 01:09 pm
-Playing: Grand Theft Auto V
-Viewers: 8 </desc>
-</programme>
-
-<programme start="20261213011044 +0000" stop="20261215201044 +0000" channel="NinjaJessica.us">
-<title lang="en"> 🔥 Cadet Ember Bell 🔥 LSPD 🔥 Clowncil 🔥 Nopixel V 🔥 GFUEL #GFUEL 🔥 </title>
-<desc lang="en"> Started: 8:10PM
-Playing: Grand Theft Auto V
-Viewers: 288 </desc>
+Viewers: 1471 </desc>
 </programme>
 
 <programme start="20261213180758 +0000" stop="20261216130758 +0000" channel="TSOR_Twang.us">
@@ -290,189 +289,245 @@ Viewers: 1 </desc>
 <title lang="en"> SUNDAY IS TODAY </title>
 <desc lang="en"> Started: 1:06PM
 Playing: Grand Theft Auto V
-Viewers: 279 </desc>
+Viewers: 520 </desc>
 </programme>
 
 <programme start="20261213180728 +0000" stop="20261216130728 +0000" channel="4hbunger.us">
 <title lang="en"> Joe Mathers - Sgt. 555 LSPD - NoPixel V - </title>
 <desc lang="en"> Started: 1:07PM
 Playing: Grand Theft Auto V
-Viewers: 2 </desc>
+Viewers: 11 </desc>
+</programme>
+
+<programme start="20261213174025 +0000" stop="20261216124025 +0000" channel="hol_stream.us">
+<title lang="en"> JUNE - NOPIXEL V AOE monitor broke everything broke scuffed stream </title>
+<desc lang="en"> Started: 12:40PM
+Playing: Grand Theft Auto V
+Viewers: 191 </desc>
+</programme>
+
+<programme start="20261213173712 +0000" stop="20261216123712 +0000" channel="kaelea.us">
+<title lang="en"> Eliza D. Stellano - Mayor of Los Sundays 🧑‍🎄 - nopixel V </title>
+<desc lang="en"> Started: 12:37PM
+Playing: Grand Theft Auto V
+Viewers: 60 </desc>
+</programme>
+
+<programme start="20261213125542 +0000" stop="20261216075542 +0000" channel="falloftheseason.us">
+<title lang="en"> Duck Dinner time break - - NPV - (: </title>
+<desc lang="en"> Started: 7:55AM
+Playing: Grand Theft Auto V
+Viewers: 112 </desc>
+</programme>
+
+<programme start="20261213011044 +0000" stop="20261215201044 +0000" channel="NinjaJessica.us">
+<title lang="en"> 🔥 Cadet Ember Bell 🔥 LSPD 🔥 Clowncil 🔥 Nopixel V 🔥 GFUEL #GFUEL 🔥 </title>
+<desc lang="en"> Started: 8:10PM
+Playing: Grand Theft Auto V
+Viewers: 283 </desc>
 </programme>
 
 <programme start="20261213180930 +0000" stop="20261216130930 +0000" channel="royalcreates.us">
 <title lang="en"> Wendy Mond - Clowncil - NoPixel 5.0 </title>
 <desc lang="en"> Started: 1:09PM
 Playing: Grand Theft Auto V
-Viewers: 39 </desc>
+Viewers: 120 </desc>
 </programme>
 
-<programme start="20261213000000 +0000" stop="20261216131323 +0000" channel="rexs.us">
+<programme start="20261213181546 +0000" stop="20261216131546 +0000" channel="gregsstory.us">
+<title lang="en"> M1 MISSION - Ollie Templeton - DOA- Brick Boi Records - Nopixel V </title>
+<desc lang="en"> Started: 1:15PM
+Playing: Grand Theft Auto V
+Viewers: 1 </desc>
+</programme>
+
+<programme start="20261213000000 +0000" stop="20261216132154 +0000" channel="rexs.us">
 <title lang="en"> Rex "Cooked Schedule" Bracchimus | NoPixel V 🟢🟢Kick Stream☝️ </title>
 <desc lang="en"> Started: 
 Playing: Grand Theft Auto V (GTA)
 Viewers: 38 </desc>
 </programme>
 
-<programme start="20261213000000 +0000" stop="20261216131323 +0000" channel="travpiper.us">
+<programme start="20261213000000 +0000" stop="20261216132154 +0000" channel="travpiper.us">
 <title lang="en"> COP+ TYLER PETERS | NOPIXEL | LSPD 🟢🟢Kick Stream☝️ </title>
 <desc lang="en"> Started: 
 Playing: Grand Theft Auto V (GTA)
 Viewers: 47 </desc>
 </programme>
 
-<programme start="20261213000000 +0000" stop="20261216131323 +0000" channel="arniev.us">
+<programme start="20261213000000 +0000" stop="20261216132154 +0000" channel="arniev.us">
 <title lang="en"> 2nd place pov 🟢🟢Kick Stream☝️ </title>
 <desc lang="en"> Started: 
 Playing: Grand Theft Auto V (GTA)
 Viewers: 0 </desc>
 </programme>
 
-<programme start="20261213000000 +0000" stop="20261216131323 +0000" channel="vanillayoshee.us">
+<programme start="20261213000000 +0000" stop="20261216132154 +0000" channel="vanillayoshee.us">
 <title lang="en"> e | the collective | nopixel v 🟢🟢Kick Stream☝️ </title>
 <desc lang="en"> Started: 
 Playing: Grand Theft Auto V (GTA)
 Viewers: 0 </desc>
 </programme>
 
-<programme start="20261213000000 +0000" stop="20261216131323 +0000" channel="4head.us">
+<programme start="20261213000000 +0000" stop="20261216132154 +0000" channel="4head.us">
 <title lang="en"> 4HEAD | NOPIXEL 5.0 | TTS 🟢🟢Kick Stream☝️ </title>
 <desc lang="en"> Started: 
 Playing: Grand Theft Auto V (GTA)
 Viewers: 4 </desc>
 </programme>
 
-<programme start="20261213000000 +0000" stop="20261216131323 +0000" channel="falloftheseason.us">
+<programme start="20261213000000 +0000" stop="20261216132154 +0000" channel="falloftheseason.us">
 <title lang="en"> Duty with friends! | 589 Clem | NPV | c: 🟢🟢Kick Stream☝️ </title>
 <desc lang="en"> Started: 
 Playing: Grand Theft Auto V (GTA)
 Viewers: 1 </desc>
 </programme>
 
-<programme start="20261213000000 +0000" stop="20261216131323 +0000" channel="scratchrp.us">
+<programme start="20261213000000 +0000" stop="20261216132154 +0000" channel="scratchrp.us">
 <title lang="en"> NoPixel V - lil Jasper Johns and Barnabussy big headache smol stream ? 🟢🟢Kick Stream☝️ </title>
 <desc lang="en"> Started: 
 Playing: Grand Theft Auto V (GTA)
 Viewers: 7 </desc>
 </programme>
 
-<programme start="20261213000000 +0000" stop="20261216131323 +0000" channel="kate.us">
+<programme start="20261213000000 +0000" stop="20261216132154 +0000" channel="kate.us">
 <title lang="en"> 🎄🎅🏼Veronica/Nancy 🎅🏼🎄 | NoPixel V | !gaming 🟢🟢Kick Stream☝️ </title>
 <desc lang="en"> Started: 
 Playing: Grand Theft Auto V (GTA)
 Viewers: 76 </desc>
 </programme>
 
-<programme start="20261213000000 +0000" stop="20261216131323 +0000" channel="matteu.us">
+<programme start="20261213000000 +0000" stop="20261216132154 +0000" channel="matteu.us">
 <title lang="en"> NOPIXEL V | LUCAS MILLER | !discord !socials | !discord !socials 🟢🟢Kick Stream☝️ </title>
 <desc lang="en"> Started: 
 Playing: Grand Theft Auto V (GTA)
 Viewers: 43 </desc>
 </programme>
 
-<programme start="20261213000000 +0000" stop="20261216131323 +0000" channel="biotox.us">
+<programme start="20261213000000 +0000" stop="20261216132155 +0000" channel="biotox.us">
 <title lang="en"> L$D OILER BJORN | NOPIXEL V 🟢🟢Kick Stream☝️ </title>
 <desc lang="en"> Started: 
 Playing: Grand Theft Auto V (GTA)
 Viewers: 66 </desc>
 </programme>
 
-<programme start="20261213000000 +0000" stop="20261216131323 +0000" channel="cheever7.us">
+<programme start="20261213000000 +0000" stop="20261216132155 +0000" channel="cheever7.us">
 <title lang="en"> NOPIXEL V | Marina then Coral 🟢🟢Kick Stream☝️ </title>
 <desc lang="en"> Started: 
 Playing: Grand Theft Auto V (GTA)
 Viewers: 0 </desc>
 </programme>
 
-<programme start="20261213000000 +0000" stop="20261216131323 +0000" channel="jack.us">
+<programme start="20261213000000 +0000" stop="20261216132155 +0000" channel="jack.us">
 <title lang="en"> Jack Cortair | NoPixel V 🟢🟢Kick Stream☝️ </title>
 <desc lang="en"> Started: 
 Playing: Grand Theft Auto V (GTA)
 Viewers: 0 </desc>
 </programme>
 
-<programme start="20261213000000 +0000" stop="20261216131323 +0000" channel="leonarwho.us">
+<programme start="20261213000000 +0000" stop="20261216132155 +0000" channel="leonarwho.us">
 <title lang="en"> Kelly Dean, House Fund Earning | NoPixel V 🟢🟢Kick Stream☝️ </title>
 <desc lang="en"> Started: 
 Playing: Grand Theft Auto V (GTA)
 Viewers: 0 </desc>
 </programme>
 
-<programme start="20261213000000 +0000" stop="20261216131323 +0000" channel="traycee.us">
+<programme start="20261213000000 +0000" stop="20261216132155 +0000" channel="traycee.us">
 <title lang="en"> Lexi Law | Nopixel V 🟢🟢Kick Stream☝️ </title>
 <desc lang="en"> Started: 
 Playing: Grand Theft Auto V (GTA)
 Viewers: 63 </desc>
 </programme>
 
-<programme start="20261213000000 +0000" stop="20261216131323 +0000" channel="m-atte.us">
+<programme start="20261213000000 +0000" stop="20261216132155 +0000" channel="m-atte.us">
 <title lang="en"> Gaming! Christmas is coming! 🟢🟢Kick Stream☝️ </title>
 <desc lang="en"> Started: 
 Playing: Grand Theft Auto V (GTA)
 Viewers: 1 </desc>
 </programme>
 
-<programme start="20261213000000 +0000" stop="20261216131323 +0000" channel="klutch.us">
+<programme start="20261213000000 +0000" stop="20261216132155 +0000" channel="klutch.us">
 <title lang="en"> [DROPS ON] STORY COMPLETE 🐀 100% GRIND & DEVIOUS LICKS🐀 Easter Eggs? 🐀 !MDM 🐀 🟢🟢Kick Stream☝️ </title>
 <desc lang="en"> Started: 
 Playing: Grand Theft Auto VI (GTA)
 Viewers: 0 </desc>
 </programme>
 
-<programme start="20261213000000 +0000" stop="20261216131323 +0000" channel="cathie.us">
+<programme start="20261213000000 +0000" stop="20261216132155 +0000" channel="cathie.us">
 <title lang="en"> Jane Winters | NoPixel V 🟢🟢Kick Stream☝️ </title>
 <desc lang="en"> Started: 
 Playing: Grand Theft Auto V (GTA)
 Viewers: 7 </desc>
 </programme>
 
-<programme start="20261213000000 +0000" stop="20261216131323 +0000" channel="vgzz.us">
+<programme start="20261213000000 +0000" stop="20261216132155 +0000" channel="vgzz.us">
 <title lang="en"> NOPIXEL V | Vasquez Sindacco | !dc !g4skins #ad 🟢🟢Kick Stream☝️ </title>
 <desc lang="en"> Started: 
 Playing: Grand Theft Auto V (GTA)
 Viewers: 87 </desc>
 </programme>
 
-<programme start="20261213000000 +0000" stop="20261216131323 +0000" channel="zpapz.us">
+<programme start="20261213000000 +0000" stop="20261216132155 +0000" channel="zpapz.us">
 <title lang="en"> Ventura - Protecting Dawson From Lang - NPV 🟢🟢Kick Stream☝️ </title>
 <desc lang="en"> Started: 
 Playing: Grand Theft Auto V (GTA)
 Viewers: 75 </desc>
 </programme>
 
-<programme start="20261213000000 +0000" stop="20261216131323 +0000" channel="katec.us">
+<programme start="20261213000000 +0000" stop="20261216132155 +0000" channel="katec.us">
 <title lang="en"> GTA 6 until 4PM EST Nopixel - Buddha v. PD court case | Nopixel V 🟢🟢Kick Stream☝️ </title>
 <desc lang="en"> Started: 
 Playing: Grand Theft Auto VI (GTA)
 Viewers: 7 </desc>
 </programme>
 
-<programme start="20261213000000 +0000" stop="20261216131323 +0000" channel="missbombastic.us">
+<programme start="20261213000000 +0000" stop="20261216132155 +0000" channel="missbombastic.us">
 <title lang="en"> Ruby York | nopixelV | GTARP | Police Roleplay 🟢🟢Kick Stream☝️ </title>
 <desc lang="en"> Started: 
 Playing: Grand Theft Auto V (GTA)
 Viewers: 0 </desc>
 </programme>
 
-<programme start="20261213000000 +0000" stop="20261216131323 +0000" channel="itscaitlincarol.us">
+<programme start="20261213000000 +0000" stop="20261216132155 +0000" channel="itscaitlincarol.us">
 <title lang="en"> Kate Barlow | Lang Buddha vs THE LAW | NPV 🟢🟢Kick Stream☝️ </title>
 <desc lang="en"> Started: 
 Playing: Grand Theft Auto V (GTA)
 Viewers: 20 </desc>
 </programme>
 
-<programme start="20261213000000 +0000" stop="20261216131323 +0000" channel="4hbunger.us">
+<programme start="20261213000000 +0000" stop="20261216132155 +0000" channel="4hbunger.us">
 <title lang="en"> Joe Mathers | Sgt. 555 LSPD | NoPixel V | 🟢🟢Kick Stream☝️ </title>
 <desc lang="en"> Started: 
 Playing: Grand Theft Auto V (GTA)
 Viewers: 6 </desc>
 </programme>
 
-<programme start="20261213000000 +0000" stop="20261216131323 +0000" channel="joans.us">
+<programme start="20261213000000 +0000" stop="20261216132155 +0000" channel="joans.us">
 <title lang="en"> ava / lazy sunday / nopixel v 🟢🟢Kick Stream☝️ </title>
 <desc lang="en"> Started: 
 Playing: Grand Theft Auto V (GTA)
 Viewers: 34 </desc>
+</programme>
+
+<programme start="20261213000000 +0000" stop="20261216132155 +0000" channel="thedlinquent.us">
+<title lang="en"> Cass Sterling - Paleto Gang - NPV 🟢🟢Kick Stream☝️ </title>
+<desc lang="en"> Started: 
+Playing: Grand Theft Auto V (GTA)
+Viewers: 0 </desc>
+</programme>
+
+<programme start="20261213000000 +0000" stop="20261216132155 +0000" channel="imaceinhd.us">
+<title lang="en"> Jonah | Geronimo | nopixel V 🟢🟢Kick Stream☝️ </title>
+<desc lang="en"> Started: 
+Playing: Grand Theft Auto V (GTA)
+Viewers: 10 </desc>
+</programme>
+
+<programme start="20261213000000 +0000" stop="20261216132155 +0000" channel="frododachi.us">
+<title lang="en"> PIO FRODO DACCI LSPD | NOPIXEL V 🟢🟢Kick Stream☝️ </title>
+<desc lang="en"> Started: 
+Playing: Grand Theft Auto V (GTA)
+Viewers: 0 </desc>
 </programme>
 
 
