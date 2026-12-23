@@ -1,103 +1,76 @@
     <div class="category" onclick="highlightCategory(this)" data-category="09HongKong">09HongKong</div>
+      <div class="sub-item" data-category="09HongKong" data-title="Jordan Miles | Moving on &amp; healing | NoPixel V" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_jennaembers-854x480.jpg" data-viewers="127" onclick="playStream('jennaembers')">
+        <span class="username">jennaembers</span>
+        <span class="viewer-count">🔴127</span>
+      </div>
       <div class="sub-item" data-category="09HongKong" data-title="EIZEN ZHANG  &#x2F;&#x2F; OLD COUNTRY &#x2F;&#x2F; NOPIXEL V" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_plashir-854x480.jpg" data-viewers="33" onclick="playStream('plashir')">
         <span class="username">plashir</span>
         <span class="viewer-count">🔴33</span>
       </div>
-      <div class="sub-item" data-category="09HongKong" data-title="Jordan Miles | Moving on &amp; healing | NoPixel V" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_jennaembers-854x480.jpg" data-viewers="110" onclick="playStream('jennaembers')">
-        <span class="username">jennaembers</span>
-        <span class="viewer-count">🔴110</span>
-      </div>
-      <div class="sub-item" data-category="09HongKong" data-title="Luciano DiCenzo 🌴Old Country🌴 NoPixel V ❗LIVE 2PM EST MON-SAT ❗YouTube @ZetarkClips 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/7814589/thumbnail.jpeg?height=720" data-viewers="891" onclick="playStream('zetark')">
-        <span class="username">zetark</span>
-        <span class="viewer-count">🟢891</span>
-      </div>
-      <div class="sub-item" data-category="09HongKong" data-title="jack kettleballs | late nite session | nopixel v &#x2F;&#x2F; coding after 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/25807086/thumbnail.jpeg?height=720" data-viewers="438" onclick="playStream('peppo')">
-        <span class="username">peppo</span>
-        <span class="viewer-count">🟢438</span>
-      </div>
-      <div class="sub-item" data-category="09HongKong" data-title="Elle Queenie | NoPixel V | 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/71528987/thumbnail.jpeg?height=720" data-viewers="419" onclick="playStream('itsellecee')">
-        <span class="username">itsellecee</span>
-        <span class="viewer-count">🟢419</span>
-      </div>
-      <div class="sub-item" data-category="09HongKong" data-title="Vito DiCenzo | NoPIxel V | COOKED AF | !discord !vods 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/7815455/thumbnail.jpeg?height=720" data-viewers="355" onclick="playStream('crocc')">
-        <span class="username">crocc</span>
-        <span class="viewer-count">🟢355</span>
-      </div>
-      <div class="sub-item" data-category="09HongKong" data-title="Carlo Marciano | Old Country | NoPixel V 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/1398042/thumbnail.jpeg?height=720" data-viewers="112" onclick="playStream('versa')">
+      <div class="sub-item" data-category="09HongKong" data-title="Carlo Marciano | Old Country | NoPixel V 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/1398042/thumbnail.jpeg?height=720" data-viewers="114" onclick="playStream('versa')">
         <span class="username">versa</span>
-        <span class="viewer-count">🟢112</span>
+        <span class="viewer-count">🟢114</span>
+      </div>
+      <div class="sub-item" data-category="09HongKong" data-title="jack kettleballs | late nite session | nopixel v &#x2F;&#x2F; coding after 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/25807086/thumbnail.jpeg?height=720" data-viewers="436" onclick="playStream('peppo')">
+        <span class="username">peppo</span>
+        <span class="viewer-count">🟢436</span>
+      </div>
+      <div class="sub-item" data-category="09HongKong" data-title="Luciano DiCenzo 🌴Old Country🌴 NoPixel V ❗LIVE 2PM EST MON-SAT ❗YouTube @ZetarkClips 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/7814589/thumbnail.jpeg?height=720" data-viewers="887" onclick="playStream('zetark')">
+        <span class="username">zetark</span>
+        <span class="viewer-count">🟢887</span>
+      </div>
+      <div class="sub-item" data-category="09HongKong" data-title="Elle Queenie | NoPixel V | 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/71528987/thumbnail.jpeg?height=720" data-viewers="406" onclick="playStream('itsellecee')">
+        <span class="username">itsellecee</span>
+        <span class="viewer-count">🟢406</span>
+      </div>
+      <div class="sub-item" data-category="09HongKong" data-title="Vito DiCenzo | NoPIxel V | COOKED AF | !discord !vods 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/7815455/thumbnail.jpeg?height=720" data-viewers="351" onclick="playStream('crocc')">
+        <span class="username">crocc</span>
+        <span class="viewer-count">🟢351</span>
       </div>
     <div class="category" onclick="highlightCategory(this)" data-category="09LSD">09LSD</div>
-      <div class="sub-item" data-category="09LSD" data-title="Gloryon | Nopixel V 🐊 Car Repair Cost Me WAYYYY TOO MUCH But I&#39;m HERE 🐊 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/2851301/thumbnail.jpeg?height=720" data-viewers="308" onclick="playStream('garek')">
+      <div class="sub-item" data-category="09LSD" data-title="Gloryon | Nopixel V 🐊 Car Repair Cost Me WAYYYY TOO MUCH But I&#39;m HERE 🐊 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/2851301/thumbnail.jpeg?height=720" data-viewers="299" onclick="playStream('garek')">
         <span class="username">garek</span>
-        <span class="viewer-count">🟢85 🔴223</span>
-      </div>
-    <div class="category" onclick="highlightCategory(this)" data-category="09BrickBois">09BrickBois</div>
-      <div class="sub-item" data-category="09BrickBois" data-title="🔥DROPS HERE🔥T-UNIT🔥NOPIXEL V🔥HUGE RACE TODAY🔥XMAS UPDATE?🔥 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/1830228/thumbnail.jpeg?height=720" data-viewers="3359" onclick="playStream('anthonyz')">
-        <span class="username">anthonyz</span>
-        <span class="viewer-count">🟢3359</span>
-      </div>
-    <div class="category" onclick="highlightCategory(this)" data-category="09Cleveland">09Cleveland</div>
-      <div class="sub-item" data-category="09Cleveland" data-title="🌴Got the worst ending so we playing again CHAPTER 1 🌴!youtube !tiktok 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/74045/thumbnail.jpeg?height=720" data-viewers="125" onclick="playStream('reina')">
-        <span class="username">reina</span>
-        <span class="viewer-count">🟢125</span>
-      </div>
-      <div class="sub-item" data-category="09Cleveland" data-title="!SUBATHON DAY 20 | Quinton &quot;Ilya&quot; Quantum ---&gt; MC | NoPixel V !discord !gamersupps use code ARCHITECT" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_theearchitect-854x480.jpg" data-viewers="47" onclick="playStream('theearchitect')">
-        <span class="username">theearchitect</span>
-        <span class="viewer-count">🔴47</span>
-      </div>
-    <div class="category" onclick="highlightCategory(this)" data-category="10SixC">10SixC</div>
-      <div class="sub-item" data-category="10SixC" data-title="Kelly Dean, The Best Drug Salesman Yet • Lotus • NoPixel V 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/2424801/thumbnail.jpeg?height=720" data-viewers="27" onclick="playStream('leonarwho')">
-        <span class="username">leonarwho</span>
-        <span class="viewer-count">🟢27</span>
-      </div>
-      <div class="sub-item" data-category="10SixC" data-title="🚨Alan Kyles🚨 | NoPixel V | !discord !socials 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/1422984/thumbnail.jpeg?height=720" data-viewers="41" onclick="playStream('chelb')">
-        <span class="username">chelb</span>
-        <span class="viewer-count">🟢41</span>
-      </div>
-      <div class="sub-item" data-category="10SixC" data-title="Aoki Ma | 6C | Nopixel V 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/63701816/thumbnail.jpeg?height=720" data-viewers="287" onclick="playStream('moesabai')">
-        <span class="username">moesabai</span>
-        <span class="viewer-count">🟢287</span>
+        <span class="viewer-count">🟢84 🔴215</span>
       </div>
     <div class="category" onclick="highlightCategory(this)" data-category="58Uncategorized">58Uncategorized</div>
-      <div class="sub-item" data-category="58Uncategorized" data-title="SEAN CODY NOPIXEL V - DAY 9 OF 12 DAYS OF CHINMAS - discord" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_cringechin-854x480.jpg" data-viewers="298" onclick="playStream('cringechin')">
+      <div class="sub-item" data-category="58Uncategorized" data-title="SEAN CODY NOPIXEL V - DAY 9 OF 12 DAYS OF CHINMAS - discord" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_cringechin-854x480.jpg" data-viewers="318" onclick="playStream('cringechin')">
         <span class="username">cringechin</span>
-        <span class="viewer-count">🔴298</span>
+        <span class="viewer-count">🔴318</span>
       </div>
-      <div class="sub-item" data-category="58Uncategorized" data-title="GOOF GANG - NoPixel V - Gunther Al Steve" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_gutturalsteve-854x480.jpg" data-viewers="118" onclick="playStream('GutturalSteve')">
+      <div class="sub-item" data-category="58Uncategorized" data-title="GOOF GANG - NoPixel V - Gunther Al Steve" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_gutturalsteve-854x480.jpg" data-viewers="121" onclick="playStream('GutturalSteve')">
         <span class="username">GutturalSteve</span>
-        <span class="viewer-count">🔴118</span>
+        <span class="viewer-count">🔴121</span>
       </div>
-      <div class="sub-item" data-category="58Uncategorized" data-title="MoMoney MoWork - Monique - NP 5.0" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_bfly-854x480.jpg" data-viewers="78" onclick="playStream('BFLY')">
+      <div class="sub-item" data-category="58Uncategorized" data-title="MoMoney MoWork - Monique - NP 5.0" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_bfly-854x480.jpg" data-viewers="77" onclick="playStream('BFLY')">
         <span class="username">BFLY</span>
-        <span class="viewer-count">🔴78</span>
+        <span class="viewer-count">🔴77</span>
       </div>
-      <div class="sub-item" data-category="58Uncategorized" data-title="Caucasian Dragon - NoPixel V - UZI ACQUIRED" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_ilovemygirlfriend-854x480.jpg" data-viewers="69" onclick="playStream('ILoveMyGirlfriend')">
+      <div class="sub-item" data-category="58Uncategorized" data-title="Caucasian Dragon - NoPixel V - UZI ACQUIRED" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_ilovemygirlfriend-854x480.jpg" data-viewers="77" onclick="playStream('ILoveMyGirlfriend')">
         <span class="username">ILoveMyGirlfriend</span>
-        <span class="viewer-count">🔴69</span>
+        <span class="viewer-count">🔴77</span>
       </div>
-      <div class="sub-item" data-category="58Uncategorized" data-title="this one surely wont be a bottle episode - NoPixelV - merch links" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_drxerolive-854x480.jpg" data-viewers="25" onclick="playStream('DrXeroLive')">
+      <div class="sub-item" data-category="58Uncategorized" data-title="this one surely wont be a bottle episode - NoPixelV - merch links" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_drxerolive-854x480.jpg" data-viewers="23" onclick="playStream('DrXeroLive')">
         <span class="username">DrXeroLive</span>
-        <span class="viewer-count">🔴25</span>
+        <span class="viewer-count">🔴23</span>
       </div>
-      <div class="sub-item" data-category="58Uncategorized" data-title="valentine dalla perf0rmance in nopixel v ♡ 35% off gift subs" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_muatty-854x480.jpg" data-viewers="19" onclick="playStream('muatty')">
-        <span class="username">muatty</span>
-        <span class="viewer-count">🔴19</span>
-      </div>
-      <div class="sub-item" data-category="58Uncategorized" data-title="NoPixel V - Calvin Bane" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_learntoswim-854x480.jpg" data-viewers="17" onclick="playStream('learntoswim')">
+      <div class="sub-item" data-category="58Uncategorized" data-title="NoPixel V - Calvin Bane" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_learntoswim-854x480.jpg" data-viewers="18" onclick="playStream('learntoswim')">
         <span class="username">learntoswim</span>
-        <span class="viewer-count">🔴17</span>
+        <span class="viewer-count">🔴18</span>
       </div>
-      <div class="sub-item" data-category="58Uncategorized" data-title="🥒 Santa is Almost Here to Hit the Streets - Dominic Vinclair - nopixel V GTA RP - PickleTuber 🥒" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_ruffpickle-854x480.jpg" data-viewers="13" onclick="playStream('RuffPickle')">
-        <span class="username">RuffPickle</span>
+      <div class="sub-item" data-category="58Uncategorized" data-title="Rizzo - NoPixel V - The Rizzler" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_wildfiredaniel-854x480.jpg" data-viewers="13" onclick="playStream('WildfireDaniel')">
+        <span class="username">WildfireDaniel</span>
         <span class="viewer-count">🔴13</span>
       </div>
-      <div class="sub-item" data-category="58Uncategorized" data-title="Rizzo - NoPixel V - The Rizzler" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_wildfiredaniel-854x480.jpg" data-viewers="12" onclick="playStream('WildfireDaniel')">
-        <span class="username">WildfireDaniel</span>
-        <span class="viewer-count">🔴12</span>
+      <div class="sub-item" data-category="58Uncategorized" data-title="valentine dalla perf0rmance in nopixel v ♡ 35% off gift subs" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_muatty-854x480.jpg" data-viewers="13" onclick="playStream('muatty')">
+        <span class="username">muatty</span>
+        <span class="viewer-count">🔴13</span>
       </div>
       <div class="sub-item" data-category="58Uncategorized" data-title="Taelyn Thuy Le - NoPixel V - Chapter 26 -- still feeling sick on xmas week :( gtarp npv np4 socials" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_misaratae-854x480.jpg" data-viewers="10" onclick="playStream('misaratae')">
         <span class="username">misaratae</span>
+        <span class="viewer-count">🔴10</span>
+      </div>
+      <div class="sub-item" data-category="58Uncategorized" data-title="🥒 Santa is Almost Here to Hit the Streets - Dominic Vinclair - nopixel V GTA RP - PickleTuber 🥒" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_ruffpickle-854x480.jpg" data-viewers="10" onclick="playStream('RuffPickle')">
+        <span class="username">RuffPickle</span>
         <span class="viewer-count">🔴10</span>
       </div>
       <div class="sub-item" data-category="58Uncategorized" data-title="Spending a day - Iona Welles - Nopixel V - SURELY fine today" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_sherlovi-854x480.jpg" data-viewers="9" onclick="playStream('Sherlovi')">
@@ -121,121 +94,144 @@
         <span class="viewer-count">🔴2</span>
       </div>
     <div class="category" onclick="highlightCategory(this)" data-category="01Cops">01Cops</div>
-      <div class="sub-item" data-category="01Cops" data-title="Officer Gilly Griffin • Mission to Become Shift 3 Motor Unit Lead • LSPD 550 • GTA RP • NoPixel V • @CloakRP ⭐" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_cloakrp-854x480.jpg" data-viewers="178" onclick="playStream('CloakRP')">
+      <div class="sub-item" data-category="01Cops" data-title="Officer Gilly Griffin • Mission to Become Shift 3 Motor Unit Lead • LSPD 550 • GTA RP • NoPixel V • @CloakRP ⭐" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_cloakrp-854x480.jpg" data-viewers="206" onclick="playStream('CloakRP')">
         <span class="username">CloakRP</span>
-        <span class="viewer-count">🔴178</span>
+        <span class="viewer-count">🔴206</span>
       </div>
-      <div class="sub-item" data-category="01Cops" data-title="💰🦩🏖️2,000,000 - Ch.4 - Day 11!!🏖️🦩💰| !twitter | !discorda 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/7819666/thumbnail.jpeg?height=720" data-viewers="19" onclick="playStream('gopnikrp')">
+      <div class="sub-item" data-category="01Cops" data-title="💰🦩🏖️2,000,000 - Ch.4 - Day 11!!🏖️🦩💰| !twitter | !discorda 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/7819666/thumbnail.jpeg?height=720" data-viewers="20" onclick="playStream('gopnikrp')">
         <span class="username">gopnikrp</span>
-        <span class="viewer-count">🟢19</span>
+        <span class="viewer-count">🟢20</span>
       </div>
-      <div class="sub-item" data-category="01Cops" data-title="3 Sleeps | Ruby York | nopixelV | GTARP | Police Roleplay 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/1478975/thumbnail.jpeg?height=720" data-viewers="220" onclick="playStream('missbombastic')">
+      <div class="sub-item" data-category="01Cops" data-title="3 Sleeps | Ruby York | nopixelV | GTARP | Police Roleplay 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/1478975/thumbnail.jpeg?height=720" data-viewers="216" onclick="playStream('missbombastic')">
         <span class="username">missbombastic</span>
-        <span class="viewer-count">🟢220</span>
+        <span class="viewer-count">🟢216</span>
       </div>
-      <div class="sub-item" data-category="01Cops" data-title="Jonah | Geronimo | nopixel V 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/64966382/thumbnail.jpeg?height=720" data-viewers="43" onclick="playStream('imaceinhd')">
+      <div class="sub-item" data-category="01Cops" data-title="Jonah | Geronimo | nopixel V 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/64966382/thumbnail.jpeg?height=720" data-viewers="46" onclick="playStream('imaceinhd')">
         <span class="username">imaceinhd</span>
-        <span class="viewer-count">🟢43</span>
+        <span class="viewer-count">🟢46</span>
       </div>
       <div class="sub-item" data-category="01Cops" data-title="🔥 Cadet Ember Bell 🔥 LSPD 🔥 Clowncil 🔥 Nopixel V 🔥 !starforge !GFUEL #GFUEL 🔥" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_ninjajessica-854x480.jpg" data-viewers="69" onclick="playStream('ninjajessica')">
         <span class="username">ninjajessica</span>
         <span class="viewer-count">🔴69</span>
       </div>
-      <div class="sub-item" data-category="01Cops" data-title="Isaac Downes | LSPD Day #36 | NoPixel V | !discord 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/88307514/thumbnail.jpeg?height=720" data-viewers="46" onclick="playStream('itsfabelz')">
+      <div class="sub-item" data-category="01Cops" data-title="Isaac Downes | LSPD Day #36 | NoPixel V | !discord 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/88307514/thumbnail.jpeg?height=720" data-viewers="44" onclick="playStream('itsfabelz')">
         <span class="username">itsfabelz</span>
-        <span class="viewer-count">🟢18 🔴28</span>
+        <span class="viewer-count">🟢19 🔴25</span>
       </div>
-      <div class="sub-item" data-category="01Cops" data-title="Joe Mathers | Sgt. 555 LSPD | NoPixel V | 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/16348445/thumbnail.jpeg?height=720" data-viewers="52" onclick="playStream('4hbunger')">
+      <div class="sub-item" data-category="01Cops" data-title="Joe Mathers | Sgt. 555 LSPD | NoPixel V | 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/16348445/thumbnail.jpeg?height=720" data-viewers="47" onclick="playStream('4hbunger')">
         <span class="username">4hbunger</span>
-        <span class="viewer-count">🟢28 🔴24</span>
+        <span class="viewer-count">🟢23 🔴24</span>
       </div>
-    <div class="category" onclick="highlightCategory(this)" data-category="11BNE">11BNE</div>
-      <div class="sub-item" data-category="11BNE" data-title="Primo | BNE | NoPixel V | Inspectah Gadget | Bare Corn" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_b_hoopla-854x480.jpg" data-viewers="2" onclick="playStream('b_hoopla')">
-        <span class="username">b_hoopla</span>
-        <span class="viewer-count">🔴2</span>
+    <div class="category" onclick="highlightCategory(this)" data-category="10SixC">10SixC</div>
+      <div class="sub-item" data-category="10SixC" data-title="Kelly Dean, The Best Drug Salesman Yet • Lotus • NoPixel V 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/2424801/thumbnail.jpeg?height=720" data-viewers="28" onclick="playStream('leonarwho')">
+        <span class="username">leonarwho</span>
+        <span class="viewer-count">🟢28</span>
       </div>
-      <div class="sub-item" data-category="11BNE" data-title="oozi ⏰ZAHN ZIAS⏰NOPIXEL V⏰BNE⏰CLICK HERE⏰SUCH A LATE GUY⏰HELP⏰SMALL STREAM⏰TINIEST EVER⏰" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_hazan-854x480.jpg" data-viewers="169" onclick="playStream('Hazan')">
-        <span class="username">Hazan</span>
-        <span class="viewer-count">🔴169</span>
+      <div class="sub-item" data-category="10SixC" data-title="Aoki Ma | 6C | Nopixel V 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/63701816/thumbnail.jpeg?height=720" data-viewers="281" onclick="playStream('moesabai')">
+        <span class="username">moesabai</span>
+        <span class="viewer-count">🟢281</span>
       </div>
-      <div class="sub-item" data-category="11BNE" data-title="BNE BUBBLE 🥹 Nopixel 5 🥹 TRAP A-THON 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/108904/thumbnail.jpeg?height=720" data-viewers="107" onclick="playStream('zaytyree')">
-        <span class="username">zaytyree</span>
-        <span class="viewer-count">🟢107</span>
+      <div class="sub-item" data-category="10SixC" data-title="🚨Alan Kyles🚨 | NoPixel V | !discord !socials 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/1422984/thumbnail.jpeg?height=720" data-viewers="51" onclick="playStream('chelb')">
+        <span class="username">chelb</span>
+        <span class="viewer-count">🟢51</span>
       </div>
     <div class="category" onclick="highlightCategory(this)" data-category="57Independent">57Independent</div>
       <div class="sub-item" data-category="57Independent" data-title="Tig Oconner I No PixelV I Multi-Stream I Business Baddie Happy Holidays I NPV Card pack giveaways" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_rawrparty-854x480.jpg" data-viewers="157" onclick="playStream('RawrParty')">
         <span class="username">RawrParty</span>
         <span class="viewer-count">🔴157</span>
       </div>
-      <div class="sub-item" data-category="57Independent" data-title="Day 338-365 Pip - Caspian - DaveyBe - NoPixel V - Chapter 4 Part 1 - Youre In" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_daveybe-854x480.jpg" data-viewers="83" onclick="playStream('Daveybe')">
+      <div class="sub-item" data-category="57Independent" data-title="Day 338-365 Pip - Caspian - DaveyBe - NoPixel V - Chapter 4 Part 1 - Youre In" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_daveybe-854x480.jpg" data-viewers="82" onclick="playStream('Daveybe')">
         <span class="username">Daveybe</span>
-        <span class="viewer-count">🔴83</span>
+        <span class="viewer-count">🔴82</span>
       </div>
-      <div class="sub-item" data-category="57Independent" data-title="kendall whitlock -- nopixel v -- what could possibly go wrong today [#8]" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_hashtagdylaan-854x480.jpg" data-viewers="22" onclick="playStream('hashtagdylaan')">
+      <div class="sub-item" data-category="57Independent" data-title="kendall whitlock -- nopixel v -- what could possibly go wrong today [#8]" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_hashtagdylaan-854x480.jpg" data-viewers="19" onclick="playStream('hashtagdylaan')">
         <span class="username">hashtagdylaan</span>
-        <span class="viewer-count">🔴22</span>
+        <span class="viewer-count">🔴19</span>
       </div>
-      <div class="sub-item" data-category="57Independent" data-title="🧑‍🎄 nikki meadows 🧑‍🎄- nopixel v - bingo tiktok" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_alyoren-854x480.jpg" data-viewers="13" onclick="playStream('AlyOren')">
-        <span class="username">AlyOren</span>
-        <span class="viewer-count">🔴13</span>
-      </div>
-      <div class="sub-item" data-category="57Independent" data-title="It&#39;s GTA VI Time Again 💅💋🌴🦋💕" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_cannayaps-854x480.jpg" data-viewers="9" onclick="playStream('cannayaps')">
+      <div class="sub-item" data-category="57Independent" data-title="It&#39;s GTA VI Time Again 💅💋🌴🦋💕" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_cannayaps-854x480.jpg" data-viewers="8" onclick="playStream('cannayaps')">
         <span class="username">cannayaps</span>
-        <span class="viewer-count">🔴9</span>
+        <span class="viewer-count">🔴8</span>
       </div>
       <div class="sub-item" data-category="57Independent" data-title="Tony Leung - Jiang Wayne - 316 BCSO - NoPixel V" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_nismodoma-854x480.jpg" data-viewers="1" onclick="playStream('NismoDOMA')">
         <span class="username">NismoDOMA</span>
         <span class="viewer-count">🔴1</span>
       </div>
-      <div class="sub-item" data-category="57Independent" data-title="✨ FINDING GTA SECRETS ✨ | !discord !yt" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_aikobliss-854x480.jpg" data-viewers="160" onclick="playStream('aikobliss')">
+      <div class="sub-item" data-category="57Independent" data-title="✨ FINDING GTA SECRETS ✨ | !discord !yt" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_aikobliss-854x480.jpg" data-viewers="164" onclick="playStream('aikobliss')">
         <span class="username">aikobliss</span>
-        <span class="viewer-count">🔴160</span>
+        <span class="viewer-count">🔴164</span>
       </div>
-      <div class="sub-item" data-category="57Independent" data-title="Aqua Azzaro | NoPixel V | Cozy Day 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/3316161/thumbnail.jpeg?height=720" data-viewers="98" onclick="playStream('justkiku')">
+      <div class="sub-item" data-category="57Independent" data-title="Aqua Azzaro | NoPixel V | Cozy Day 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/3316161/thumbnail.jpeg?height=720" data-viewers="95" onclick="playStream('justkiku')">
         <span class="username">justkiku</span>
-        <span class="viewer-count">🟢98</span>
+        <span class="viewer-count">🟢95</span>
       </div>
-      <div class="sub-item" data-category="57Independent" data-title="Cora Star ★ The Collective ★ NoPixel V ★ @ms_star 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/2905838/thumbnail.jpeg?height=720" data-viewers="442" onclick="playStream('ms_star')">
+      <div class="sub-item" data-category="57Independent" data-title="Cora Star ★ The Collective ★ NoPixel V ★ @ms_star 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/2905838/thumbnail.jpeg?height=720" data-viewers="449" onclick="playStream('ms_star')">
         <span class="username">ms_star</span>
-        <span class="viewer-count">🟢442</span>
+        <span class="viewer-count">🟢449</span>
+      </div>
+    <div class="category" onclick="highlightCategory(this)" data-category="11BNE">11BNE</div>
+      <div class="sub-item" data-category="11BNE" data-title="oozi ⏰ZAHN ZIAS⏰NOPIXEL V⏰BNE⏰CLICK HERE⏰SUCH A LATE GUY⏰HELP⏰SMALL STREAM⏰TINIEST EVER⏰" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_hazan-854x480.jpg" data-viewers="171" onclick="playStream('Hazan')">
+        <span class="username">Hazan</span>
+        <span class="viewer-count">🔴171</span>
+      </div>
+      <div class="sub-item" data-category="11BNE" data-title="Primo | BNE | NoPixel V | Inspectah Gadget | Bare Corn" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_b_hoopla-854x480.jpg" data-viewers="3" onclick="playStream('b_hoopla')">
+        <span class="username">b_hoopla</span>
+        <span class="viewer-count">🔴3</span>
+      </div>
+      <div class="sub-item" data-category="11BNE" data-title="BNE BUBBLE 🥹 Nopixel 5 🥹 TRAP A-THON 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/108904/thumbnail.jpeg?height=720" data-viewers="111" onclick="playStream('zaytyree')">
+        <span class="username">zaytyree</span>
+        <span class="viewer-count">🟢111</span>
+      </div>
+    <div class="category" onclick="highlightCategory(this)" data-category="09BrickBois">09BrickBois</div>
+      <div class="sub-item" data-category="09BrickBois" data-title="🔥DROPS HERE🔥T-UNIT🔥NOPIXEL V🔥HUGE RACE TODAY🔥XMAS UPDATE?🔥 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/1830228/thumbnail.jpeg?height=720" data-viewers="3370" onclick="playStream('anthonyz')">
+        <span class="username">anthonyz</span>
+        <span class="viewer-count">🟢3370</span>
       </div>
     <div class="category" onclick="highlightCategory(this)" data-category="02LSPD">02LSPD</div>
-      <div class="sub-item" data-category="02LSPD" data-title="💰🦩🏖️2,000,000 - Ch.4 - Day 11!!🏖️🦩💰| !twitter | !discorda 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/7819666/thumbnail.jpeg?height=720" data-viewers="19" onclick="playStream('gopnikrp')">
+      <div class="sub-item" data-category="02LSPD" data-title="💰🦩🏖️2,000,000 - Ch.4 - Day 11!!🏖️🦩💰| !twitter | !discorda 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/7819666/thumbnail.jpeg?height=720" data-viewers="20" onclick="playStream('gopnikrp')">
         <span class="username">gopnikrp</span>
-        <span class="viewer-count">🟢19</span>
+        <span class="viewer-count">🟢20</span>
       </div>
-      <div class="sub-item" data-category="02LSPD" data-title="3 Sleeps | Ruby York | nopixelV | GTARP | Police Roleplay 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/1478975/thumbnail.jpeg?height=720" data-viewers="220" onclick="playStream('missbombastic')">
+      <div class="sub-item" data-category="02LSPD" data-title="3 Sleeps | Ruby York | nopixelV | GTARP | Police Roleplay 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/1478975/thumbnail.jpeg?height=720" data-viewers="216" onclick="playStream('missbombastic')">
         <span class="username">missbombastic</span>
-        <span class="viewer-count">🟢220</span>
+        <span class="viewer-count">🟢216</span>
       </div>
-      <div class="sub-item" data-category="02LSPD" data-title="Jonah | Geronimo | nopixel V 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/64966382/thumbnail.jpeg?height=720" data-viewers="43" onclick="playStream('imaceinhd')">
+      <div class="sub-item" data-category="02LSPD" data-title="Jonah | Geronimo | nopixel V 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/64966382/thumbnail.jpeg?height=720" data-viewers="46" onclick="playStream('imaceinhd')">
         <span class="username">imaceinhd</span>
-        <span class="viewer-count">🟢43</span>
+        <span class="viewer-count">🟢46</span>
       </div>
       <div class="sub-item" data-category="02LSPD" data-title="🔥 Cadet Ember Bell 🔥 LSPD 🔥 Clowncil 🔥 Nopixel V 🔥 !starforge !GFUEL #GFUEL 🔥" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_ninjajessica-854x480.jpg" data-viewers="69" onclick="playStream('ninjajessica')">
         <span class="username">ninjajessica</span>
         <span class="viewer-count">🔴69</span>
       </div>
-      <div class="sub-item" data-category="02LSPD" data-title="Joe Mathers | Sgt. 555 LSPD | NoPixel V | 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/16348445/thumbnail.jpeg?height=720" data-viewers="28" onclick="playStream('4hbunger')">
+      <div class="sub-item" data-category="02LSPD" data-title="Joe Mathers | Sgt. 555 LSPD | NoPixel V | 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/16348445/thumbnail.jpeg?height=720" data-viewers="23" onclick="playStream('4hbunger')">
         <span class="username">4hbunger</span>
-        <span class="viewer-count">🟢28</span>
+        <span class="viewer-count">🟢23</span>
       </div>
     <div class="category" onclick="highlightCategory(this)" data-category="17Clowns">17Clowns</div>
-      <div class="sub-item" data-category="17Clowns" data-title="Moose Knuckles - Clown - NoPixel V - NPV" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_zaxx386-854x480.jpg" data-viewers="144" onclick="playStream('zaxx386')">
+      <div class="sub-item" data-category="17Clowns" data-title="Moose Knuckles - Clown - NoPixel V - NPV" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_zaxx386-854x480.jpg" data-viewers="129" onclick="playStream('zaxx386')">
         <span class="username">zaxx386</span>
-        <span class="viewer-count">🔴144</span>
+        <span class="viewer-count">🔴129</span>
       </div>
-      <div class="sub-item" data-category="17Clowns" data-title="Chloe&#39;s Event | Callista &quot;Jingles&quot; Bell | Nopixel V | Clowncil" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_totallynotbelltower-854x480.jpg" data-viewers="136" onclick="playStream('totallynotbelltower')">
+      <div class="sub-item" data-category="17Clowns" data-title="Chloe&#39;s Event | Callista &quot;Jingles&quot; Bell | Nopixel V | Clowncil" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_totallynotbelltower-854x480.jpg" data-viewers="160" onclick="playStream('totallynotbelltower')">
         <span class="username">totallynotbelltower</span>
-        <span class="viewer-count">🔴136</span>
+        <span class="viewer-count">🔴160</span>
       </div>
-      <div class="sub-item" data-category="17Clowns" data-title="🤡 Dee Mented 🪓 NoPixel V !softperma" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_charli-854x480.jpg" data-viewers="371" onclick="playStream('charli')">
+      <div class="sub-item" data-category="17Clowns" data-title="🤡 Dee Mented 🪓 NoPixel V !softperma" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_charli-854x480.jpg" data-viewers="395" onclick="playStream('charli')">
         <span class="username">charli</span>
-        <span class="viewer-count">🔴371</span>
+        <span class="viewer-count">🔴395</span>
       </div>
       <div class="sub-item" data-category="17Clowns" data-title="Tessa Lamb | gifts | NoPixel V RP" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_nakkida-854x480.jpg" data-viewers="913" onclick="playStream('nakkida')">
         <span class="username">nakkida</span>
         <span class="viewer-count">🔴913</span>
+      </div>
+    <div class="category" onclick="highlightCategory(this)" data-category="09Cleveland">09Cleveland</div>
+      <div class="sub-item" data-category="09Cleveland" data-title="🌴Got the worst ending so we playing again CHAPTER 1 🌴!youtube !tiktok 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/74045/thumbnail.jpeg?height=720" data-viewers="125" onclick="playStream('reina')">
+        <span class="username">reina</span>
+        <span class="viewer-count">🟢125</span>
+      </div>
+      <div class="sub-item" data-category="09Cleveland" data-title="!SUBATHON DAY 20 | Quinton &quot;Ilya&quot; Quantum ---&gt; MC | NoPixel V !discord !gamersupps use code ARCHITECT" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_theearchitect-854x480.jpg" data-viewers="47" onclick="playStream('theearchitect')">
+        <span class="username">theearchitect</span>
+        <span class="viewer-count">🔴47</span>
       </div>
     <div class="category" onclick="highlightCategory(this)" data-category="11DOA">11DOA</div>
       <div class="sub-item" data-category="11DOA" data-title="Sick! Birthday in 2 days! ! Starting Chapter 4 | First playthrough | Follow : @dumpykdog 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/3711189/thumbnail.jpeg?height=720" data-viewers="3" onclick="playStream('dumpykdog')">
@@ -245,53 +241,53 @@
     <div class="category" onclick="highlightCategory(this)" data-category="41Crayons">41Crayons</div>
       <div class="sub-item" data-category="41Crayons" data-title="~💎Ruby Sapphire💎 ~ 🟣Purple Crayon🟣~ NoPixel V ~ Come Say Hi! ~ 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/1542739/thumbnail.jpeg?height=720" data-viewers="19" onclick="playStream('emalee12')">
         <span class="username">emalee12</span>
-        <span class="viewer-count">🟢3 🔴16</span>
+        <span class="viewer-count">🟢4 🔴15</span>
       </div>
     <div class="category" onclick="highlightCategory(this)" data-category="07Doctors">07Doctors</div>
-      <div class="sub-item" data-category="07Doctors" data-title="Jeremy Shimizu | Ep. 39 Jr. Journalist | Nopixel V 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/74359660/thumbnail.jpeg?height=720" data-viewers="11" onclick="playStream('ramenjd')">
+      <div class="sub-item" data-category="07Doctors" data-title="Jeremy Shimizu | Ep. 39 Jr. Journalist | Nopixel V 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/74359660/thumbnail.jpeg?height=720" data-viewers="26" onclick="playStream('ramenjd')">
         <span class="username">ramenjd</span>
-        <span class="viewer-count">🟢2 🔴9</span>
+        <span class="viewer-count">🟢17 🔴9</span>
       </div>
     <div class="category" onclick="highlightCategory(this)" data-category="18SinnerSt">18SinnerSt</div>
-      <div class="sub-item" data-category="18SinnerSt" data-title="Nino Chavez - NoPixel 5.0 | discord.gg&#x2F;dasMEHDI 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/2389043/thumbnail.jpeg?height=720" data-viewers="2835" onclick="playStream('dasmehdi')">
-        <span class="username">dasmehdi</span>
-        <span class="viewer-count">🟢2835</span>
-      </div>
-      <div class="sub-item" data-category="18SinnerSt" data-title="Clyde | WE BUY GOLD | GOCC | nopixel V 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/23667975/thumbnail.jpeg?height=720" data-viewers="5" onclick="playStream('mackaelroni')">
+      <div class="sub-item" data-category="18SinnerSt" data-title="Clyde | WE BUY GOLD | GOCC | nopixel V 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/23667975/thumbnail.jpeg?height=720" data-viewers="3" onclick="playStream('mackaelroni')">
         <span class="username">mackaelroni</span>
-        <span class="viewer-count">🟢4 🔴1</span>
+        <span class="viewer-count">🟢2 🔴1</span>
       </div>
-    <div class="category" onclick="highlightCategory(this)" data-category="11Hydra">11Hydra</div>
-      <div class="sub-item" data-category="11Hydra" data-title="Rexarius Bracchimus | Tea | NoPixel V 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/82084/thumbnail.jpeg?height=720" data-viewers="49" onclick="playStream('rexs')">
-        <span class="username">rexs</span>
-        <span class="viewer-count">🟢49</span>
-      </div>
-      <div class="sub-item" data-category="11Hydra" data-title="SUSIE CARMICHAEL | VTUBER | NoPixel V 5.0 WL | 🚓👮‍♀️ LSPD 🚓👮‍♀️ | 🐍 HYDRA 🐍 | 🤠 BCSO 🤠 | 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/2740654/thumbnail.jpeg?height=720" data-viewers="50" onclick="playStream('kemony')">
-        <span class="username">kemony</span>
-        <span class="viewer-count">🟢50</span>
+      <div class="sub-item" data-category="18SinnerSt" data-title="Nino Chavez - NoPixel 5.0 | discord.gg&#x2F;dasMEHDI 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/2389043/thumbnail.jpeg?height=720" data-viewers="2853" onclick="playStream('dasmehdi')">
+        <span class="username">dasmehdi</span>
+        <span class="viewer-count">🟢2853</span>
       </div>
     <div class="category" onclick="highlightCategory(this)" data-category="11BPM">11BPM</div>
-      <div class="sub-item" data-category="11BPM" data-title="🔥🌴 RAYMOND ROMANOV 🌴🔥 NOPIXEL V -&gt; GTA6 STORY AFTER 🟢 !Socials 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/118958/thumbnail.jpeg?height=720" data-viewers="903" onclick="playStream('rayc')">
-        <span class="username">rayc</span>
-        <span class="viewer-count">🟢903</span>
-      </div>
-      <div class="sub-item" data-category="11BPM" data-title="Leon Odowd | $71,955 BY TONIGHT OR I&#39;M DONE | 9 HOUR GRIND | NoPixel V 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/22312159/thumbnail.jpeg?height=720" data-viewers="194" onclick="playStream('wackytally')">
+      <div class="sub-item" data-category="11BPM" data-title="Leon Odowd | $71,955 BY TONIGHT OR I&#39;M DONE | 9 HOUR GRIND | NoPixel V 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/22312159/thumbnail.jpeg?height=720" data-viewers="198" onclick="playStream('wackytally')">
         <span class="username">wackytally</span>
-        <span class="viewer-count">🟢194</span>
+        <span class="viewer-count">🟢198</span>
+      </div>
+      <div class="sub-item" data-category="11BPM" data-title="🔥🌴 RAYMOND ROMANOV 🌴🔥 NOPIXEL V -&gt; GTA6 STORY AFTER 🟢 !Socials 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/118958/thumbnail.jpeg?height=720" data-viewers="906" onclick="playStream('rayc')">
+        <span class="username">rayc</span>
+        <span class="viewer-count">🟢906</span>
+      </div>
+    <div class="category" onclick="highlightCategory(this)" data-category="11Hydra">11Hydra</div>
+      <div class="sub-item" data-category="11Hydra" data-title="Rexarius Bracchimus | Tea | NoPixel V 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/82084/thumbnail.jpeg?height=720" data-viewers="47" onclick="playStream('rexs')">
+        <span class="username">rexs</span>
+        <span class="viewer-count">🟢47</span>
+      </div>
+      <div class="sub-item" data-category="11Hydra" data-title="SUSIE CARMICHAEL | VTUBER | NoPixel V 5.0 WL | 🚓👮‍♀️ LSPD 🚓👮‍♀️ | 🐍 HYDRA 🐍 | 🤠 BCSO 🤠 | 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/2740654/thumbnail.jpeg?height=720" data-viewers="55" onclick="playStream('kemony')">
+        <span class="username">kemony</span>
+        <span class="viewer-count">🟢55</span>
       </div>
     <div class="category" onclick="highlightCategory(this)" data-category="04Marshalls">04Marshalls</div>
-      <div class="sub-item" data-category="04Marshalls" data-title="Tony Leung &#x2F; Jiang Wayne | 316 BCSO | NoPixel V 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/52376666/thumbnail.jpeg?height=720" data-viewers="6" onclick="playStream('nismodoma')">
+      <div class="sub-item" data-category="04Marshalls" data-title="Tony Leung &#x2F; Jiang Wayne | 316 BCSO | NoPixel V 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/52376666/thumbnail.jpeg?height=720" data-viewers="11" onclick="playStream('nismodoma')">
         <span class="username">nismodoma</span>
-        <span class="viewer-count">🟢6</span>
+        <span class="viewer-count">🟢11</span>
       </div>
     <div class="category" onclick="highlightCategory(this)" data-category="25Kaneshiro">25Kaneshiro</div>
-      <div class="sub-item" data-category="25Kaneshiro" data-title="🩸You are now manually breathing yw🩸 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/3387132/thumbnail.jpeg?height=720" data-viewers="162" onclick="playStream('lunaoni')">
+      <div class="sub-item" data-category="25Kaneshiro" data-title="🩸You are now manually breathing yw🩸 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/3387132/thumbnail.jpeg?height=720" data-viewers="157" onclick="playStream('lunaoni')">
         <span class="username">lunaoni</span>
-        <span class="viewer-count">🟢162</span>
+        <span class="viewer-count">🟢157</span>
       </div>
     <div class="category" onclick="highlightCategory(this)" data-category="30Faceless">30Faceless</div>
-      <div class="sub-item" data-category="30Faceless" data-title="🔥🌴 RAYMOND ROMANOV 🌴🔥 NOPIXEL V -&gt; GTA6 STORY AFTER 🟢 !Socials 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/118958/thumbnail.jpeg?height=720" data-viewers="903" onclick="playStream('rayc')">
+      <div class="sub-item" data-category="30Faceless" data-title="🔥🌴 RAYMOND ROMANOV 🌴🔥 NOPIXEL V -&gt; GTA6 STORY AFTER 🟢 !Socials 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/118958/thumbnail.jpeg?height=720" data-viewers="906" onclick="playStream('rayc')">
         <span class="username">rayc</span>
-        <span class="viewer-count">🟢903</span>
+        <span class="viewer-count">🟢906</span>
       </div>
 
