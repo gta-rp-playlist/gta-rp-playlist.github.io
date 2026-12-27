@@ -7,9 +7,14 @@
         <span class="username">gopnikrp</span>
         <span class="viewer-count">🟢15</span>
       </div>
-      <div class="sub-item" data-category="01Cops" data-title="Davenport | LSPD | NoPixel 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/1222901/thumbnail.jpeg?height=720" data-viewers="51" onclick="playStream('aus24')">
+      <div class="sub-item" data-category="01Cops" data-title="Davenport | LSPD | NoPixel 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/1222901/thumbnail.jpeg?height=720" data-viewers="54" onclick="playStream('aus24')">
         <span class="username">aus24</span>
-        <span class="viewer-count">🟢51</span>
+        <span class="viewer-count">🟢54</span>
+      </div>
+    <div class="category" onclick="highlightCategory(this)" data-category="41Crayons">41Crayons</div>
+      <div class="sub-item" data-category="41Crayons" data-title="~💎Ruby Sapphire💎 ~ 🟣Purple Crayon🟣~ NoPixel V ~ Come Say Hi ~" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_emalee12-854x480.jpg" data-viewers="101" onclick="playStream('Emalee12')">
+        <span class="username">Emalee12</span>
+        <span class="viewer-count">🔴101</span>
       </div>
     <div class="category" onclick="highlightCategory(this)" data-category="02LSPD">02LSPD</div>
       <div class="sub-item" data-category="02LSPD" data-title="GTA 6 ONLINE MULTIPLAYER | GTA6RP SIXM !discord" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_kingjayclouted-854x480.jpg" data-viewers="93" onclick="playStream('kingjayclouted')">
@@ -20,19 +25,14 @@
         <span class="username">gopnikrp</span>
         <span class="viewer-count">🟢15</span>
       </div>
-      <div class="sub-item" data-category="02LSPD" data-title="Davenport | LSPD | NoPixel 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/1222901/thumbnail.jpeg?height=720" data-viewers="51" onclick="playStream('aus24')">
+      <div class="sub-item" data-category="02LSPD" data-title="Davenport | LSPD | NoPixel 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/1222901/thumbnail.jpeg?height=720" data-viewers="54" onclick="playStream('aus24')">
         <span class="username">aus24</span>
-        <span class="viewer-count">🟢51</span>
-      </div>
-    <div class="category" onclick="highlightCategory(this)" data-category="41Crayons">41Crayons</div>
-      <div class="sub-item" data-category="41Crayons" data-title="~💎Ruby Sapphire💎 ~ 🟣Purple Crayon🟣~ NoPixel V ~ Come Say Hi ~" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_emalee12-854x480.jpg" data-viewers="99" onclick="playStream('Emalee12')">
-        <span class="username">Emalee12</span>
-        <span class="viewer-count">🔴99</span>
+        <span class="viewer-count">🟢54</span>
       </div>
     <div class="category" onclick="highlightCategory(this)" data-category="58Uncategorized">58Uncategorized</div>
-      <div class="sub-item" data-category="58Uncategorized" data-title="Snr Deputy Helen Bach - No pixel 4.0 - Public" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_anniequar-854x480.jpg" data-viewers="12" onclick="playStream('anniequar')">
+      <div class="sub-item" data-category="58Uncategorized" data-title="Snr Deputy Helen Bach - No pixel 4.0 - Public" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_anniequar-854x480.jpg" data-viewers="17" onclick="playStream('anniequar')">
         <span class="username">anniequar</span>
-        <span class="viewer-count">🔴12</span>
+        <span class="viewer-count">🔴17</span>
       </div>
       <div class="sub-item" data-category="58Uncategorized" data-title="N0T AN EARLY BIRD TODAY - Mharvinn ROTISSERIE Cruz - NOPIXEL 4.0 GTAV RP (public) (13)" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_v91233312il-854x480.jpg" data-viewers="3" onclick="playStream('v91233312il')">
         <span class="username">v91233312il</span>
@@ -42,43 +42,43 @@
         <span class="username">BeeJeak</span>
         <span class="viewer-count">🔴1</span>
       </div>
-    <div class="category" onclick="highlightCategory(this)" data-category="11Obsidian">11Obsidian</div>
-      <div class="sub-item" data-category="11Obsidian" data-title="💥[35% OFF GIFTED SUBS] 100% PLAT TROPHY JOURNEY 💥 NOPIXEL WL NPV  💥 !SHORTS !VOD !YT !hellofresh #sponsored" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_heyimzed-854x480.jpg" data-viewers="174" onclick="playStream('heyimzed')">
-        <span class="username">heyimzed</span>
-        <span class="viewer-count">🔴174</span>
-      </div>
     <div class="category" onclick="highlightCategory(this)" data-category="09HongKong">09HongKong</div>
-      <div class="sub-item" data-category="09HongKong" data-title="Carlo Marciano | Old Country | NoPixel V 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/1398042/thumbnail.jpeg?height=720" data-viewers="233" onclick="playStream('versa')">
+      <div class="sub-item" data-category="09HongKong" data-title="Carlo Marciano | Old Country | NoPixel V 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/1398042/thumbnail.jpeg?height=720" data-viewers="224" onclick="playStream('versa')">
         <span class="username">versa</span>
-        <span class="viewer-count">🟢233</span>
+        <span class="viewer-count">🟢224</span>
       </div>
     <div class="category" onclick="highlightCategory(this)" data-category="10SixC">10SixC</div>
-      <div class="sub-item" data-category="10SixC" data-title="Kelly Dean • Nightshift • NoPixel V 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/2424801/thumbnail.jpeg?height=720" data-viewers="253" onclick="playStream('leonarwho')">
+      <div class="sub-item" data-category="10SixC" data-title="Kelly Dean • Nightshift • NoPixel V 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/2424801/thumbnail.jpeg?height=720" data-viewers="246" onclick="playStream('leonarwho')">
         <span class="username">leonarwho</span>
-        <span class="viewer-count">🟢253</span>
+        <span class="viewer-count">🟢246</span>
+      </div>
+    <div class="category" onclick="highlightCategory(this)" data-category="11Obsidian">11Obsidian</div>
+      <div class="sub-item" data-category="11Obsidian" data-title="💥[35% OFF GIFTED SUBS] 100% PLAT TROPHY JOURNEY 💥 NOPIXEL WL NPV  💥 !SHORTS !VOD !YT !hellofresh #sponsored" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_heyimzed-854x480.jpg" data-viewers="170" onclick="playStream('heyimzed')">
+        <span class="username">heyimzed</span>
+        <span class="viewer-count">🔴170</span>
       </div>
     <div class="category" onclick="highlightCategory(this)" data-category="09BrickBois">09BrickBois</div>
-      <div class="sub-item" data-category="09BrickBois" data-title="🔥DROPS HERE🔥T-UNIT🔥NOPIXEL V🔥MAJOR MONEY MAKING VIBES🔥XMAS UPDATE?🔥 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/1830228/thumbnail.jpeg?height=720" data-viewers="3742" onclick="playStream('anthonyz')">
+      <div class="sub-item" data-category="09BrickBois" data-title="🔥DROPS HERE🔥T-UNIT🔥NOPIXEL V🔥MAJOR MONEY MAKING VIBES🔥XMAS UPDATE?🔥 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/1830228/thumbnail.jpeg?height=720" data-viewers="3744" onclick="playStream('anthonyz')">
         <span class="username">anthonyz</span>
-        <span class="viewer-count">🟢3742</span>
-      </div>
-    <div class="category" onclick="highlightCategory(this)" data-category="25Kaneshiro">25Kaneshiro</div>
-      <div class="sub-item" data-category="25Kaneshiro" data-title="Kassandra Kage | Fable | Most Wanted | NoPixel V | !winds #ad" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_tinyspark-854x480.jpg" data-viewers="339" onclick="playStream('tinyspark')">
-        <span class="username">tinyspark</span>
-        <span class="viewer-count">🔴339</span>
+        <span class="viewer-count">🟢3744</span>
       </div>
     <div class="category" onclick="highlightCategory(this)" data-category="07Doctors">07Doctors</div>
-      <div class="sub-item" data-category="07Doctors" data-title="Snr Deputy Helen Bach | No pixel 4.0 | Public 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/72783852/thumbnail.jpeg?height=720" data-viewers="5" onclick="playStream('helen-bach')">
+      <div class="sub-item" data-category="07Doctors" data-title="Snr Deputy Helen Bach | No pixel 4.0 | Public 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/72783852/thumbnail.jpeg?height=720" data-viewers="6" onclick="playStream('helen-bach')">
         <span class="username">helen-bach</span>
-        <span class="viewer-count">🟢5</span>
+        <span class="viewer-count">🟢6</span>
+      </div>
+    <div class="category" onclick="highlightCategory(this)" data-category="25Kaneshiro">25Kaneshiro</div>
+      <div class="sub-item" data-category="25Kaneshiro" data-title="Kassandra Kage | Fable | Most Wanted | NoPixel V | !winds #ad" data-thumbnail="https://static-cdn.jtvnw.net/previews-ttv/live_user_tinyspark-854x480.jpg" data-viewers="327" onclick="playStream('tinyspark')">
+        <span class="username">tinyspark</span>
+        <span class="viewer-count">🔴327</span>
       </div>
     <div class="category" onclick="highlightCategory(this)" data-category="39Guild">39Guild</div>
-      <div class="sub-item" data-category="39Guild" data-title="🍃Eve Summers🍃 | Chill day | Nopixel V 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/2487172/thumbnail.jpeg?height=720" data-viewers="147" onclick="playStream('eagleaye')">
+      <div class="sub-item" data-category="39Guild" data-title="🍃Eve Summers🍃 | Chill day | Nopixel V 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/2487172/thumbnail.jpeg?height=720" data-viewers="142" onclick="playStream('eagleaye')">
         <span class="username">eagleaye</span>
-        <span class="viewer-count">🟢147</span>
+        <span class="viewer-count">🟢142</span>
       </div>
-      <div class="sub-item" data-category="39Guild" data-title="🍃Eve Summers🍃 | Chill day | Nopixel V 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/2487172/thumbnail.jpeg?height=720" data-viewers="147" onclick="playStream('eagleaye')">
+      <div class="sub-item" data-category="39Guild" data-title="🍃Eve Summers🍃 | Chill day | Nopixel V 🟢🟢Kick Stream☝️" data-thumbnail="https://web.kick.com/api/v1/channels/2487172/thumbnail.jpeg?height=720" data-viewers="142" onclick="playStream('eagleaye')">
         <span class="username">eagleaye</span>
-        <span class="viewer-count">🟢147</span>
+        <span class="viewer-count">🟢142</span>
       </div>
 
